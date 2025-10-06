@@ -1,0 +1,58 @@
+/* Common button styles */
+.navbar-button {
+  background-color: #61dafb;
+  color: #282c34;
+  font-weight: bold;
+  border: none;
+  padding: 8px 15px;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+/* The problematic .btn rule that caused absolute positioning and purple background is definitively removed */
+
+.App{
+  background-color: white;
+}
+
+.navbar {
+  background-color: #282c34;
+  padding: 15px 20px;
+  display: flex;
+  justify-content: space-between; /* Ensure elements are pushed to ends */
+  align-items: center;
+  color: white;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+  border: none;
+}
+
+.navbar > div {
+  display: flex;
+  align-items: center;
+}
+
+.navbar > div:last-child {
+  margin-left: auto; /* Pushes the rightmost div to the far right */
+}
+
+.navbar .admin_btn {
+  /* Admin button on the left, inherits from .navbar-button */
+}
+
+/* This rule applies to both Login/Register button and Logout button */
+.navbar .btn {
+  /* Inherits from .navbar-button */
+}
+
+/* Apply common hover styles to all navbar buttons */
+.navbar .navbar-button:hover {
+  background-color: #21a1f1;
+}
+
+.user-greeting {
+  white-space: nowrap;
+  color: white;
+  font-weight: bold;
+  margin-right: 0; /* No margin-right here, as it's the only element in its container when logged in */
+}
